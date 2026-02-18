@@ -1,14 +1,16 @@
 import "../global.css"
-import {FlatList, Pressable, Text, View, Image, TouchableOpacity, ScrollView} from "react-native";
+import {FlatList, Pressable, Text, View, Image, TouchableOpacity} from "react-native";
 import {SafeAreaView} from "react-native-safe-area-context";
-import Flags from "react-native-screens/src/flags";
 import {images, offers} from "@/constant"
 import {Fragment} from "react";
 import cn from 'clsx';
-import {string} from "postcss-selector-parser";
 import CartButton from "@/components/CartButton";
+import useAuthStore from "@/store/auth.store";
+
 
 export default function index() {
+    const { user } = useAuthStore();
+
     // @ts-ignore
     return (
         <SafeAreaView className="flex-1 bg-white">
@@ -65,6 +67,7 @@ export default function index() {
                         <CartButton/>
                     </View>
                 )}
+
             />
         </SafeAreaView>
 
