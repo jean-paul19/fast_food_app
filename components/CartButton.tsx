@@ -3,7 +3,7 @@ import React from 'react'
 import {images} from "@/constant";
 
 const CartButton = () => {
-    const totalItems = 10;
+    const totalItems = 0;
 
     return (
         <TouchableOpacity className="cart-btn" onPress={()=>{}}>
